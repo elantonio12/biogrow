@@ -65,7 +65,7 @@ No se necesitan recursos externos: todas las texturas se generan con código.
 | `src/info.js` | Panel de información, errores y medidor de rendimiento |
 | `src/main.js` | Punto de entrada: generación, acciones y ciclo de animación |
 
-## Relación con el protocolo
+## Relación con los conceptos del curso
 
 | Objetivo / tema | Implementación |
 |---|---|
