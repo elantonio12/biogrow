@@ -1,5 +1,7 @@
 # BioGrow 3D
 
+<p align="center"><img src="docs/logo.png" alt="BioGrow 3D" width="520"></p>
+
 Generador y simulador interactivo de crecimiento de plantas mediante sistemas-L.
 Graficación por Computadora · ESCOM-IPN · 5CV3 · Ago–Dic 2026
 
@@ -91,11 +93,41 @@ No se necesitan recursos externos: todas las texturas se generan con código.
 
 ## Evidencias
 
-<!-- Agregar capturas en docs/ y enlazarlas aquí, por ejemplo:
-![Árbol 3D](docs/arbol.png)
-![Crecimiento](docs/crecimiento.gif) -->
+Capturas de la aplicación en ejecución (Safari en macOS, MacBook Air). En todos los casos el panel de información reporta 60 FPS (16.7 ms por cuadro).
 
-_Pendiente: capturas de cada especie, del crecimiento y del panel de parámetros._
+### Árbol 3D: efecto de las iteraciones
+
+| 6 iteraciones | 7 iteraciones | 8 iteraciones |
+|---|---|---|
+| ![Árbol 3D, 6 iteraciones](docs/arbol_n6.jpg) | ![Árbol 3D, 7 iteraciones](docs/arbol_n7.jpg) | ![Árbol 3D, 8 iteraciones](docs/arbol_n8.jpg) |
+| 2,187 segmentos · 183,804 triángulos | 6,561 segmentos · 551,220 triángulos | 19,683 segmentos · 1,653,468 triángulos |
+
+### Especies
+
+| Especie | Captura | Captura |
+|---|---|---|
+| Planta 3D (regla inicial) | ![Planta 3D, 4 iteraciones](docs/planta_n4.jpg) | ![Planta 3D, 5 iteraciones](docs/planta_n5.jpg) |
+| Helecho | ![Helecho, 5 iteraciones](docs/helecho_n5.jpg) | ![Helecho, 6 iteraciones](docs/helecho_n6.jpg) |
+| Arbusto 3D | ![Arbusto 3D, 6 iteraciones](docs/arbusto_n6.jpg) | ![Arbusto 3D, 7 iteraciones](docs/arbusto_n7.jpg) |
+| Hierba estocástica | ![Hierba estocástica, 5 iteraciones](docs/hierba_n5.jpg) | ![Hierba estocástica, 6 iteraciones](docs/hierba_n6.jpg) |
+
+### Rendimiento medido
+
+| Especie | Iter. | Segmentos | Triángulos | FPS | ms/cuadro |
+|---|---|---|---|---|---|
+| Árbol 3D | 6 | 2,187 | 183,804 | 60 | 16.7 |
+| Árbol 3D | 7 | 6,561 | 551,220 | 60 | 16.6 |
+| Árbol 3D | 8 | 19,683 | 1,653,468 | 60 | 16.7 |
+| Planta 3D (regla inicial) | 4 | 2,401 | 179,380 | 60 | 16.7 |
+| Planta 3D (regla inicial) | 5 | 16,807 | 1,255,028 | 60 | 16.6 |
+| Helecho | 5 | 1,488 | 97,760 | 60 | 16.7 |
+| Helecho | 6 | 6,048 | 396,128 | 60 | 16.7 |
+| Arbusto 3D | 6 | 1,284 | 108,304 | 60 | 16.7 |
+| Arbusto 3D | 7 | 3,891 | 327,292 | 60 | 16.7 |
+| Hierba estocástica | 5 | 573 | 40,220 | 60 | 16.7 |
+| Hierba estocástica | 6 | 2,063 | 144,520 | 60 | 16.7 |
+
+60 FPS es el límite de refresco de la pantalla, así que la aplicación se mantiene a la velocidad máxima incluso con más de 1.6 millones de triángulos. El número de llamadas de dibujo no cambia con el tamaño de la planta gracias al instanciado.
 
 ## Uso de herramientas de IA
 
