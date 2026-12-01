@@ -105,9 +105,10 @@ Declaración conforme a la rúbrica de la asignatura.
 |---|---|
 | Muse | Investigación de las fórmulas y sus derivaciones (sistemas-L, tropismo, modelos de iluminación, sombras), como apoyo en la toma de decisiones técnicas |
 | Claude (Anthropic) | Análisis de errores, apoyo en el diseño de la solución, redacción y revisión del documento técnico, pruebas de la lógica y borradores del README |
-| Otras herramientas de IA | Apoyo en el resto de la implementación que no se detalla como contribución propia |
 
-**Contribuciones propias:** la implementación de la lógica del generador (reescritura de sistemas-L, interpretación de la tortuga y su integración), el diseño del front-end (panel e interfaz) y el diseño de las plantas (especies, gramáticas y parámetros).
+**Contribuciones propias:** la implementación de la lógica del generador (reescritura de sistemas-L, interpretación de la tortuga y su integración) y el diseño de las plantas (especies, gramáticas y parámetros).
+
+**Desarrollado con asistencia de IA:** el resto del proyecto, incluida la interfaz (front-end y panel de parámetros), los shaders, las texturas, las sombras y las partículas.
 
 Notas:
 
