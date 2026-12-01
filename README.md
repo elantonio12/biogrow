@@ -99,10 +99,21 @@ _Pendiente: capturas de cada especie, del crecimiento y del panel de parámetros
 
 ## Uso de herramientas de IA
 
-<!-- Completar: qué herramientas se usaron, para qué partes y cuáles fueron
-las contribuciones propias, igual que en la sección del documento técnico. -->
+Declaración conforme a la rúbrica de la asignatura.
 
-_Pendiente de completar._
+| Herramienta | Para qué se usó |
+|---|---|
+| Muse | Investigación de las fórmulas y sus derivaciones (sistemas-L, tropismo, modelos de iluminación, sombras), como apoyo en la toma de decisiones técnicas |
+| Claude (Anthropic) | Análisis de errores, apoyo en el diseño de la solución, redacción y revisión del documento técnico, pruebas de la lógica y borradores del README |
+| Otras herramientas de IA | Apoyo en el resto de la implementación que no se detalla como contribución propia |
+
+**Contribuciones propias:** la implementación de la lógica del generador (reescritura de sistemas-L, interpretación de la tortuga y su integración), el diseño del front-end (panel e interfaz) y el diseño de las plantas (especies, gramáticas y parámetros).
+
+Notas:
+
+- El desarrollo se hizo primero en local, sin repositorio remoto. El 25 de noviembre de 2026 el trabajo se organizó en commits temáticos y se subió a GitHub. El historial refleja esa organización y no el orden real de escritura.
+- Las texturas se generan con código (Canvas 2D); no se usan imágenes, modelos ni assets de terceros.
+- Bibliotecas externas: Three.js (incluye lil-gui y OrbitControls en `three/addons`) y Vite.
 
 ## Referencias principales
 
